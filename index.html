@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مينا | أعمال ومشاريع</title>
+<meta name="description" content="بورتفوليو مينا: مواقع وتطبيقات بحركة وتصميم عصري.">
+<meta name="theme-color" content="#07060d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><path d='M16 6v20M6 16h20' stroke='%23ffc861' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<div id="loader"><div class="ld-count"><span id="ldn">0</span><small>%</small></div><div class="ld-line"><i id="ldbar"></i></div><p>جاري التحميل</p></div>
+<div id="lang"><p class="lg-k">Choose your language · اختر لغتك · Choisissez votre langue</p><div class="lg-row">
+<button class="lg-b" data-l="en"><b>EN</b><span>English</span></button>
+<button class="lg-b" data-l="ar"><b>ع</b><span>العربية</span></button>
+<button class="lg-b" data-l="fr"><b>FR</b><span>Français</span></button></div></div>
+<div class="curtain c1"></div><div class="curtain c2"></div>
+<div id="progress"></div>
+<div id="cursor"></div><div id="cursor-dot"></div>
+<canvas id="fx"></canvas>
+<div class="bg"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><div class="grain"></div></div>
+
+<header class="nav">
+  <a href="#top" class="logo">M<b>.</b></a>
+  <nav><a href="#work" data-i="nav1"></a><a href="#about" data-i="nav2"></a><a href="#contact" data-i="nav3"></a><button id="swl" aria-label="language">EN · ع · FR</button></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <p class="eyebrow rv" data-i="eye"></p>
+  <h1 class="split" id="h1"></h1>
+  <p class="lead rv" data-i="lead"></p>
+  <div class="cta rv"><a href="#work" class="btn mag"><span data-i="cta1"></span> <span>↓</span></a><a href="#contact" class="btn ghost mag" data-i="cta2"></a></div>
+  <div class="scroll-hint"><i></i></div>
+  <div class="orbit"><span></span><span></span><span></span></div>
+</section>
+
+<div class="marquee"><div class="track">
+  <span>REACT</span><em>✦</em><span>MOTION</span><em>✦</em><span>UI / UX</span><em>✦</em><span>MONTAGE</span><em>✦</em><span>AI FILMS</span><em>✦</em><span>REACT</span><em>✦</em><span>MOTION</span><em>✦</em><span>UI / UX</span><em>✦</em><span>MONTAGE</span><em>✦</em><span>AI FILMS</span><em>✦</em>
+</div></div>
+
+<section id="work" class="work">
+  <h2 class="sec rv"><small>01</small><span data-i="nav1"></span></h2>
+
+  <article class="proj p1 rv" style="--a:#ffc861;--b:#8b1d3a">
+    <div class="shot tilt"><div class="phone"><img src="assets/lib.png" alt="مكتبة الصوتيات القبطية" loading="lazy"></div><i class="ring"></i></div>
+    <div class="info">
+      <span class="num">01</span>
+      <h3 data-i="p1t"></h3>
+      <p data-i="p1d"></p>
+      <ul class="tags"><li>React</li><li>Audio</li><li>Motion</li></ul>
+      <div class="links"><a class="btn mag" href="https://coptic-library.vercel.app" target="_blank" rel="noopener"><span data-i="open"></span> ↗</a><a class="btn ghost mag" href="https://github.com/mina998800/coptic-library" target="_blank" rel="noopener"><span data-i="code"></span></a></div>
+    </div>
+  </article>
+
+  <article class="proj p2 rv" style="--a:#ff7a2f;--b:#ffd23f">
+    <div class="shot tilt"><div class="phone burger" dir="ltr"><div class="bq"><div class="bun"></div><div class="pat"></div><div class="chz"></div><div class="let"></div><div class="bun2"></div><h4>CUBA<br>BURGER</h4><p>ORDER NOW</p></div></div><i class="ring"></i></div>
+    <div class="info">
+      <span class="num">02</span>
+      <h3 data-i="p2t"></h3>
+      <p data-i="p2d"></p>
+      <ul class="tags"><li>React</li><li>Serverless API</li><li>Dashboard</li></ul>
+      <div class="links"><a class="btn mag" href="https://cuba-mina-0400.vercel.app" target="_blank" rel="noopener"><span data-i="open"></span> ↗</a><a class="btn ghost mag" href="https://github.com/mina998800/cuba" target="_blank" rel="noopener"><span data-i="code"></span> ↗</a></div>
+    </div>
+  </article>
+
+  <article class="proj p3 rv" style="--a:#e0b84f;--b:#7a1a33">
+    <div class="shot tilt"><div class="phone"><img src="assets/quiz.png" alt="من سيربح الملكوت" loading="lazy"></div><i class="ring"></i></div>
+    <div class="info">
+      <span class="num">03</span>
+      <h3 data-i="p3t"></h3>
+      <p data-i="p3d"></p>
+      <ul class="tags"><li>React</li><li>TypeScript</li><li>Animation</li></ul>
+      <div class="links"><a class="btn mag" href="https://who-win-zeta.vercel.app" target="_blank" rel="noopener"><span data-i="play"></span> ↗</a><a class="btn ghost mag" href="https://github.com/mina998800/who-win" target="_blank" rel="noopener"><span data-i="code"></span></a></div>
+    </div>
+  </article>
+</section>
+
+<section id="about" class="about">
+  <h2 class="sec rv"><small>02</small><span data-i="nav2"></span></h2>
+  <p class="big rv" data-i="about"></p>
+  <div class="stats rv">
+    <div><b data-n="3">0</b><span data-i="s1"></span></div>
+    <div><b data-n="166">0</b><span data-i="s2"></span></div>
+    <div><b data-n="4">0</b><span data-i="s3"></span></div>
+  </div>
+  <div class="skills rv"><span data-i="k1"></span><span data-i="k2"></span><span data-i="k3"></span><span data-i="k4"></span><span data-i="k5"></span></div>
+</section>
+
+<section id="contact" class="contact">
+  <p class="eyebrow rv" data-i="c1"></p>
+  <h2 class="mega rv" data-i="c2"></h2>
+  <div class="cbtns rv"><a class="btn big-btn mag" href="https://wa.me/201103913380" target="_blank" rel="noopener">WhatsApp ↗</a><a class="btn big-btn ghost mag" href="mailto:mina1999adel@gmail.com"><span data-i="mail"></span> ✉</a><a class="btn big-btn ghost mag" href="https://github.com/mina998800" target="_blank" rel="noopener">GitHub ↗</a></div>
+</section>
+</main>
+<footer>© <span id="yr"></span> Mina · <span data-i="foot"></span></footer>
+<script src="main.js"></script>
+</body>
+</html>
